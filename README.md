@@ -107,4 +107,4 @@ I build data pipelines and analytics that executives act on, and in my own time 
 
 **[AURIX](https://github.com/jprakash120/aurix)**: a Python voice assistant and model-behavior research lab. It includes a behavior spec, three generations of LLM-as-judge harnesses, multi-sample violation-rate testing, a human labeling study, and the full code and data behind the paper above.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jprakash120&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=jprakash120&theme=tokyonight&hide_border=true)
