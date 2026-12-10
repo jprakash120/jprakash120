@@ -2,7 +2,7 @@
 
 ## ðŸ’« About Me
 
-Hi, I'm **Jayaprakash Makkena**, a **Data Scientist / Machine Learning** practitioner based in the United States.
+Hi, I'm **Jayaprakash Makkena**, a **Data Scientist / AI Engineer** based in the United States.
 I build data pipelines and analytics that executives act on, and in my own time I do **independent research on how large language models are evaluated**: whether the checks we use actually measure the behavior we care about.
 
 - ðŸŽ“ M.S. in Business Analytics & Information Systems, University of South Florida
@@ -19,7 +19,7 @@ I build data pipelines and analytics that executives act on, and in my own time 
 
 > Gave 16 language models from 7 developers a list of their own phrases to avoid. The banned phrases vanished in **all 16**, yet in **2 models** the behavior simply continued in new words, so a phrase check can't tell success from failure. Pre-registered study, 3,100 replies, judge validated against human labels (Îº = 0.77) and a second judge (Îº = 0.84).
 
-![Python](https://img.shields.io/badge/16_models-tested-6f42c1?style=for-the-badge)
+![Models](https://img.shields.io/badge/16_models-tested-6f42c1?style=for-the-badge)
 ![Replies](https://img.shields.io/badge/3,100-replies-0a7bbb?style=for-the-badge)
 ![Pre-registered](https://img.shields.io/badge/pre--registered-âœ“-2ea44f?style=for-the-badge)
 
@@ -57,11 +57,22 @@ I build data pipelines and analytics that executives act on, and in my own time 
 ![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=lightning&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openai&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0B0D0E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=for-the-badge&logo=openai&logoColor=white)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-412991?style=for-the-badge&logo=probot&logoColor=white)
+![LLM as a Judge](https://img.shields.io/badge/LLM--as--a--Judge-FF6F00?style=for-the-badge&logo=probot&logoColor=white)
+![Speech AI](https://img.shields.io/badge/Speech_AI-00A67E?style=for-the-badge&logo=audiomack&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -69,6 +80,19 @@ I build data pipelines and analytics that executives act on, and in my own time 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=for-the-badge&logo=llamaindex&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logo=databricks&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
 
 ---
 
