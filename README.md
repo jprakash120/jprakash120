@@ -1,33 +1,33 @@
-﻿# Hi there ðŸ‘‹
+# Hi there 👋
 
-## ðŸ’« About Me
+## 💫 About Me
 
 Hi, I'm **Jayaprakash Makkena**, a **Data Scientist / AI Engineer** based in the United States.
 I build data pipelines and analytics that executives act on, and in my own time I do **independent research on how large language models are evaluated**: whether the checks we use actually measure the behavior we care about.
 
-- ðŸŽ“ M.S. in Business Analytics & Information Systems, University of South Florida
-- ðŸ”¬ Research interests: LLM evaluation, model behavior, LLM-as-a-judge, instruction following
-- ðŸ¤– Building **AURIX**, a voice assistant that doubles as my model-behavior research lab
-- ðŸ“« Reach me at **jayaprakashjjjjj@gmail.com**
+- 🎓 M.S. in Business Analytics & Information Systems, University of South Florida
+- 🔬 Research interests: LLM evaluation, model behavior, LLM-as-a-judge, instruction following
+- 🤖 Building **AURIX**, a voice assistant that doubles as my model-behavior research lab
+- 📫 Reach me at **jayaprakashjjjjj@gmail.com**
 
 ---
 
-## ðŸ“„ Research
+## 📄 Research
 
 **Ban Lists Can Move a Behavior Instead of Removing It: Why Banned-Phrase Checks Mislead Behavior Evaluations**
 *Jayaprakash Makkena, manuscript, 2026 (arXiv link coming soon)*
 
-> Gave 16 language models from 7 developers a list of their own phrases to avoid. The banned phrases vanished in **all 16**, yet in **2 models** the behavior simply continued in new words, so a phrase check can't tell success from failure. Pre-registered study, 3,100 replies, judge validated against human labels (Îº = 0.77) and a second judge (Îº = 0.84).
+> Gave 16 language models from 7 developers a list of their own phrases to avoid. The banned phrases vanished in **all 16**, yet in **2 models** the behavior simply continued in new words, so a phrase check can't tell success from failure. Pre-registered study, 3,100 replies, judge validated against human labels (κ = 0.77) and a second judge (κ = 0.84).
 
 ![Models](https://img.shields.io/badge/16_models-tested-6f42c1?style=for-the-badge)
 ![Replies](https://img.shields.io/badge/3,100-replies-0a7bbb?style=for-the-badge)
-![Pre-registered](https://img.shields.io/badge/pre--registered-âœ“-2ea44f?style=for-the-badge)
+![Pre-registered](https://img.shields.io/badge/pre--registered-✓-2ea44f?style=for-the-badge)
 
-ðŸ“‚ Code, data and paper: [jprakash120/aurix](https://github.com/jprakash120/aurix)
+📂 Code, data and paper: [jprakash120/aurix](https://github.com/jprakash120/aurix)
 
 ---
 
-## ðŸŒ Socials
+## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-id)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayaprakashjjjjj@gmail.com)
@@ -35,7 +35,7 @@ I build data pipelines and analytics that executives act on, and in my own time 
 
 ---
 
-## ðŸ’» Tech Stack
+## 💻 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -96,7 +96,7 @@ I build data pipelines and analytics that executives act on, and in my own time 
 
 ---
 
-## ðŸ… Certifications
+## 🏅 Certifications
 
 ![Power BI Data Analyst](https://img.shields.io/badge/Microsoft-Power_BI_Data_Analyst_Associate-F2C811?style=for-the-badge&logo=microsoft&logoColor=black)
 ![Azure Data Engineer](https://img.shields.io/badge/Microsoft-Azure_Data_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
@@ -105,7 +105,7 @@ I build data pipelines and analytics that executives act on, and in my own time 
 
 ---
 
-## ðŸš€ Featured Project
+## 🚀 Featured Project
 
 **[AURIX](https://github.com/jprakash120/aurix)**: a Python voice assistant and model-behavior research lab. It includes a behavior spec, three generations of LLM-as-judge harnesses, multi-sample violation-rate testing, a human labeling study, and the full code and data behind the paper above.
 
